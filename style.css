@@ -1,98 +1,41 @@
-body{
-    background-color:#f8f5eb;
-    font-family: Arial, sans-serif;
-    direction: rtl;
-    text-align: center;
-    margin:0;
-    padding:0;
-    color:#333;
-	 background-image: url("image/reka.jpg");
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-position: center;
-    background-attachment: fixed;
+.photo{
+
+position:relative;
+overflow:hidden;
+border-radius:15px;
+
 }
 
-h1{
-    background-color:#0b5d3b;
-    color:white;
-    padding:20px;
-    margin:0;
-    font-size:42px;
-    text-shadow:2px 2px 5px black;
+.photo img{
+
+width:100%;
+display:block;
+transition:.5s;
+
 }
 
-h2{
-    color:#0b5d3b;
-    font-size:32px;
-    margin-top:40px;
-    border-bottom:3px solid #c9a227;
-    display:inline-block;
-    padding-bottom:8px;
+.photo:hover img{
+
+transform:scale(1.15);
+
 }
 
-p{
-    font-size:20px;
-    line-height:1.8;
-    width:80%;
-    margin:auto;
-    margin-top:20px;
+.overlay{
+
+position:absolute;
+bottom:-100%;
+left:0;
+width:100%;
+padding:20px;
+background:rgba(0,0,0,.75);
+color:white;
+text-align:center;
+transition:.5s;
+
 }
 
-ol{
-    font-size:24px;
-    list-style-position:inside;
-}
+.photo:hover .overlay{
 
-img{
-    width:450px;
-    border-radius:15px;
-    border:5px solid #c9a227;
-    box-shadow:0 8px 20px rgba(0,0,0,0.3);
-    margin:20px;
-    transition:0.4s;
-}
+bottom:0;
 
-img:hover{
-    transform:scale(1.05);
-    box-shadow:0 12px 30px rgba(0,0,0,0.5);
-}
-
-a{
-    color:#0b5d3b;
-    text-decoration:none;
-    font-weight:bold;
-    font-size:20px;
-}
-
-a:hover{
-    color:#c9a227;
-}
-
-b{
-    color:#7b2d26;
-}
-table{
-    margin:30px auto;
-    border-collapse:collapse;
-    width:60%;
-    background:white;
-}
-
-th, td{
-    border:2px solid #0b5d3b;
-    padding:15px;
-    text-align:center;
-}
-
-th{
-    background:#0b5d3b;
-    color:white;
-}
-
-input{
-    width:90%;
-    padding:8px;
-    border-radius:5px;
-    border:1px solid #999;
 }
